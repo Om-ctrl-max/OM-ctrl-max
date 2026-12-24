@@ -1,16 +1,16 @@
 <h1 align="center">Hi 👋, I'm Om Narayan</h1>
-<h3 align="center">A passionate developer from India</h3>
+<h3 align="center">A passionate AI ENGINEER from India</h3>
 
 ###
 
 <img align="right" height="160" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHFyOWdzZnBreHM3bWgzNHo1a284aW84ZmVseHh1c2Y4ZGNyMHZrNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JIX9t2j0ZTN9S/giphy.gif"  />
 
 ###
-- 🔭 I'm currently working on **Backend**
+- 🔭 I'm currently working on **AI PROJECTS**
   
-- 🌱 I'm currently learning **Spring Boot, Spring AI**
+- 🌱 I'm currently learning **RAG, Automation**
 
-- 💬 Ask me about **Java,Javascript,NodeJs,ExpressJs,MongoDB,SQL**  
+- 💬 Ask me about **LLM, MongoDB, SQL, Agentic AI**  
 
 - 📫 How to reach me **email.onarayan566@gmail.com**
 
